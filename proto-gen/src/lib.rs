@@ -16,12 +16,12 @@ mod output;
 mod util;
 
 // Names
-const CODED_INPUT_STREAM: &str = "PPPHCHDBPKE";
-const MERGE_FROM: &str = "NNMIABKFEOJ";
-const GET_CMD_ID: &str = "DKHALDDAFFC";
-const UNKNOWN_FIELD_SET: &str = "EGLPLOHEAEL";
-const BYTE_STRING: &str = "IKNGGHOCDBF";
-const PROTOBUF_ANY: &str = "MODDNDNMHFM";
+const CODED_INPUT_STREAM: &str = "LHGFAMEAMLA";
+const MERGE_FROM: &str = "BLCGJEODCKJ";
+const GET_CMD_ID: &str = "JPKJBCBPBCH";
+const UNKNOWN_FIELD_SET: &str = "FABDKOBEGCN";
+const BYTE_STRING: &str = "GOLKKNIFHMD";
+const PROTOBUF_ANY: &str = "DBNFAOLGPMK";
 
 struct TrackedValues<'tc> {
     type_cache: &'tc TypeCache,
